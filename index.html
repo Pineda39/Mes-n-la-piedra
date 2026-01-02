@@ -1,0 +1,882 @@
+    <meta charSet="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossOrigin="anonymous"
+    />
+    <link
+      id="google-fonts-link"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/8e98006f77.js"
+      crossOrigin="anonymous"
+    ></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>:root { --accent-color: #F7B801FF; --accent2-color: #F77F00FF; --accent3-color: #D1495BFF; --accent4-color: #8E44ADFF; --primary-color: #5B84B1FF; --dark-text-color: #1F2937FF; --gray-text-color: #6B728EFF; --button-padding-x: 12px; --button-padding-y: 8px; --font-family-body: Open Sans; --light-text-color: #FFFFFFFF; --dark-border-color: #495057FF; --light-border-color: #CED4DAFF; --font-family-heading: Poppins; --button-rounded-radius: 5px; --dark-background-color: #1F2937FF; --light-background-color: #F7FAFCFF; --medium-background-color: #E2E8F0FF; --primary-button-text-color: #FFFFFFFF; --secondary-button-bg-color: #E57373FF; --secondary-button-text-color: #FFFFFFFF; --primary-button-hover-bg-color: #3E5675FF; --primary-button-hover-text-color: #FFFFFFFF; --secondary-button-hover-bg-color: #B53934FF; --secondary-button-hover-text-color: #FFFFFFFF; }</style>
+    <style>
+
+.hovered-element {
+  outline: #3871E0 dashed 2px;
+}
+
+.clicked-element {
+  outline: #3871E0 solid 2px;
+}
+
+.clicked-code-section {
+  border: #3B82F6 solid 2px;
+}
+</style>
+    <style>
+    /* Logo custom styling */
+    [data-logo] {
+      filter: brightness(0) saturate(100%) invert(76%) sepia(89%) saturate(1126%) hue-rotate(359deg) brightness(103%) contrast(96%);
+    }
+  </style>
+    <title>Mesón La Piedra - Exquisita gastronomía en un ambiente acogedor</title>
+<meta name="description" content="Disfrute de una extensa carta de platos tradicionales y modernos en Mesón La Piedra. Especialidad en carnes, pescados y deliciosos postres caseros. Reserve ahora!">
+<meta name="language" content="es">
+<meta property="og:title" content="Mesón La Piedra - Exquisita gastronomía en un ambiente acogedor">
+<meta property="og:description" content="Disfrute de una extensa carta de platos tradicionales y modernos en Mesón La Piedra. Especialidad en carnes, pescados y deliciosos postres caseros. Reserve ahora!">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Mesón La Piedra - Exquisita gastronomía en un ambiente acogedor">
+<meta name="twitter:description" content="Disfrute de una extensa carta de platos tradicionales y modernos en Mesón La Piedra. Especialidad en carnes, pescados y deliciosos postres caseros. Reserve ahora!">
+  </head><body class="h-full bg-white">
+    <div class="frame-root">
+      <div class="frame-content">
+        <div class="[font-family:var(--font-family-body)]"><div><header id="global-header" class="code-section bg-[var(--dark-background-color)] sticky top-0 z-50 shadow-lg">
+  <div class="container mx-auto px-4">
+    <div class="flex items-center justify-between">
+      <!-- Logo -->
+      <a href="/" class="flex-shrink-0">
+        <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/d5bb251d-6385-4c07-287d-2aa43eee3f00/public" alt="Mesón La Piedra" class="h-28 py-2 w-auto" data-logo="">
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center space-x-8">
+        <a href="/about" class="text-[var(--light-text-color)] hover:text-[var(--accent-color)] transition-colors duration-300 font-[family-name:var(--font-family-body)] text-base">Nosotros</a>
+        <a href="/menu" class="text-[var(--light-text-color)] hover:text-[var(--accent-color)] transition-colors duration-300 font-[family-name:var(--font-family-body)] text-base">Menú</a>
+        <a href="/reservations" class="text-[var(--light-text-color)] hover:text-[var(--accent-color)] transition-colors duration-300 font-[family-name:var(--font-family-body)] text-base">Reservas</a>
+        <a href="/gallery" class="text-[var(--light-text-color)] hover:text-[var(--accent-color)] transition-colors duration-300 font-[family-name:var(--font-family-body)] text-base">Galería</a>
+        <a href="/reservations" class="bg-[var(--accent-color)] text-[var(--dark-text-color)] px-6 py-3 rounded-[var(--button-rounded-radius)] font-[family-name:var(--font-family-heading)] font-semibold hover:bg-[var(--accent2-color)] transition-all duration-300 transform hover:scale-105">
+          Reserva Tu Mesa
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button data-landingsite-mobile-menu-toggle="" class="lg:hidden text-[var(--light-text-color)] focus:outline-none">
+        <i class="fas fa-bars text-2xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <nav data-landingsite-mobile-menu="" class="hidden lg:hidden pb-4">
+      <div class="flex flex-col space-y-4 mt-4">
+        <a href="/about" class="text-[var(--light-text-color)] hover:text-[var(--accent-color)] transition-colors duration-300 font-[family-name:var(--font-family-body)] text-base py-2">Nosotros</a>
+        <a href="/menu" class="text-[var(--light-text-color)] hover:text-[var(--accent-color)] transition-colors duration-300 font-[family-name:var(--font-family-body)] text-base py-2">Menú</a>
+        <a href="/reservations" class="text-[var(--light-text-color)] hover:text-[var(--accent-color)] transition-colors duration-300 font-[family-name:var(--font-family-body)] text-base py-2">Reservas</a>
+        <a href="/gallery" class="text-[var(--light-text-color)] hover:text-[var(--accent-color)] transition-colors duration-300 font-[family-name:var(--font-family-body)] text-base py-2">Galería</a>
+        <a href="/reservations" class="bg-[var(--accent-color)] text-[var(--dark-text-color)] px-6 py-3 rounded-[var(--button-rounded-radius)] font-[family-name:var(--font-family-heading)] font-semibold text-center hover:bg-[var(--accent2-color)] transition-all duration-300">
+          Reserva Tu Mesa
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+</div><div><section class="code-section relative min-h-screen flex items-center justify-center overflow-hidden" id="sicwhb6">
+  <!-- Background Image with Overlay -->
+  <div class="absolute inset-0 z-0">
+    <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/a2244dab-f3bf-4226-cc30-32d90a397800/public" alt="A beautifully plated gourmet dish served at a sophisticated event, accompanied by fine wine and elegant table settings. The dim lighting and luxurious ambiance create an intimate dining atmosphere. Perfect for themes related to fine dining, luxury events, and gastronomy." data-media="{"id":"2212532765","src":"iStock","type":"image"}" class="w-full h-full object-cover">
+    <div class="absolute inset-0 bg-gradient-to-br from-[#1F2937] via-[#1F2937dd] to-[#1F2937aa]"></div>
+  </div>
+
+  <!-- Floating Decorative Elements -->
+  <div class="absolute top-20 left-10 w-20 h-20 bg-[var(--accent-color)] rounded-full opacity-20 blur-3xl animate-pulse"></div>
+  <div class="absolute bottom-40 right-20 w-32 h-32 bg-[var(--accent2-color)] rounded-full opacity-20 blur-3xl animate-pulse" style="animation-delay: 1s;"></div>
+
+  <!-- Hero Content -->
+  <div class="container mx-auto px-4 py-20 relative z-10">
+    <div class="max-w-4xl mx-auto text-center">
+      <!-- Badge -->
+      <div class="inline-flex items-center bg-[var(--accent-color)] bg-opacity-20 backdrop-blur-sm border border-[var(--accent-color)] rounded-full px-6 py-2 mb-8 transform hover:scale-105 transition-all duration-300">
+        <i class="fas fa-star text-[var(--accent-color)] mr-2"></i>
+        <span class="text-[var(--light-text-color)] font-[family-name:var(--font-family-body)] text-sm font-semibold">Auténtica Experiencia Gastronómica</span>
+      </div>
+
+      <!-- Main Headline -->
+      <h1 class="font-[family-name:var(--font-family-heading)] font-bold text-5xl sm:text-6xl lg:text-7xl text-[var(--light-text-color)] mb-6 leading-tight">
+        Descubre el Sabor de la
+        <span class="text-transparent bg-clip-text bg-gradient-to-r from-[var(--accent-color)] to-[var(--accent2-color)]">Cocina Tradicional</span>
+      </h1>
+
+      <!-- Subheadline -->
+      <p class="text-[var(--light-text-color)] text-lg sm:text-xl lg:text-2xl font-[family-name:var(--font-family-body)] mb-8 leading-relaxed max-w-3xl mx-auto opacity-90">
+        Carnes a la piedra y a las brasas, especialidades ibéricas y platos
+        caseros que celebran los sabores auténticos de España
+      </p>
+
+      <!-- CTA Buttons -->
+      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
+        <a href="/reservations" class="group bg-[var(--accent-color)] text-[var(--dark-text-color)] px-8 py-4 rounded-[var(--button-rounded-radius)] font-[family-name:var(--font-family-heading)] font-bold text-lg hover:bg-[var(--accent2-color)] transition-all duration-300 transform hover:scale-105 hover:shadow-2xl flex items-center">
+          Reserva Tu Mesa
+          <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform duration-300"></i>
+        </a>
+        <a href="/menu" class="bg-transparent border-2 border-[var(--light-text-color)] text-[var(--light-text-color)] px-8 py-4 rounded-[var(--button-rounded-radius)] font-[family-name:var(--font-family-heading)] font-bold text-lg hover:bg-[var(--light-text-color)] hover:text-[var(--dark-text-color)] transition-all duration-300 transform hover:scale-105">
+          Ver Nuestro Menú
+        </a>
+      </div>
+
+      <!-- Trust Signal -->
+      <p class="text-[var(--light-text-color)] text-sm font-[family-name:var(--font-family-body)] opacity-75">
+        <i class="fas fa-check-circle text-[var(--accent-color)] mr-2"></i>
+        Reservas disponibles todos los días
+      </p>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+      <i class="fas fa-chevron-down text-[var(--light-text-color)] text-2xl opacity-50"></i>
+    </div>
+  </div>
+</section>
+
+<section class="code-section py-20 bg-[var(--light-background-color)] relative overflow-hidden" id="s7ujw5k">
+  <!-- Background Pattern -->
+  <div class="absolute inset-0 opacity-5">
+    <div class="absolute top-0 left-0 w-96 h-96 bg-[var(--accent-color)] rounded-full blur-3xl"></div>
+    <div class="absolute bottom-0 right-0 w-96 h-96 bg-[var(--accent2-color)] rounded-full blur-3xl"></div>
+  </div>
+
+  <div class="container mx-auto px-4 relative z-10">
+    <!-- Section Header -->
+    <div class="text-center mb-16">
+      <h2 class="font-[family-name:var(--font-family-heading)] font-bold text-4xl sm:text-5xl text-[var(--dark-text-color)] mb-4">
+        Nuestras Especialidades
+      </h2>
+      <p class="text-[var(--gray-text-color)] text-lg font-[family-name:var(--font-family-body)] max-w-2xl mx-auto">
+        Disfruta de lo mejor de la gastronomía tradicional con un toque
+        contemporáneo
+      </p>
+    </div>
+
+    <!-- Specialty Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Card 1: Carnes a la Piedra -->
+      <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2">
+        <div class="relative h-64 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/a8240745-0936-4127-1531-fd07e2f22100/public" alt="Gourmet beef dish with mashed potatoes and sauce, elegantly plated with wine glasses on a wooden table." data-media="{"id":"2184330237","src":"iStock","type":"image"}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-[#1F2937] to-transparent opacity-60"></div>
+          <div class="absolute top-4 right-4 bg-[var(--accent-color)] text-[var(--dark-text-color)] px-4 py-2 rounded-full font-[family-name:var(--font-family-heading)] font-bold text-sm">
+            <i class="fas fa-fire mr-1"></i> Popular
+          </div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-2xl text-[var(--dark-text-color)] mb-3">
+            Carnes a la Piedra
+          </h3>
+          <p class="text-[var(--gray-text-color)] font-[family-name:var(--font-family-body)] mb-4">
+            Chuletón de ternera gallega, Tomahawk, y más cortes premium que
+            cocinas a tu gusto en piedra volcánica caliente
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-[var(--accent2-color)] font-[family-name:var(--font-family-heading)] font-bold text-xl">Desde 50€</span>
+            <a href="/menu" class="text-[var(--primary-color)] font-[family-name:var(--font-family-body)] font-semibold hover:text-[var(--accent-color)] transition-colors duration-300">
+              Ver más <i class="fas fa-arrow-right ml-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Especialidades Ibéricas -->
+      <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2">
+        <div class="relative h-64 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/77c8e068-1eb4-495a-d48a-9a582d837800/publicContain" alt="A chef skillfully plating a perfectly cooked piece of fish, drizzled with sauce, showcasing culinary artistry in a modern kitchen setting. Focus on fine dining presentation." data-media="{"id":"2189905037","src":"iStock","type":"image"}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-[#1F2937] to-transparent opacity-60"></div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-2xl text-[var(--dark-text-color)] mb-3">
+            Especialidades Ibéricas
+          </h3>
+          <p class="text-[var(--gray-text-color)] font-[family-name:var(--font-family-body)] mb-4">
+            Secreto ibérico, pluma, largatitos y otras delicias del cerdo
+            ibérico, preparadas con maestría
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-[var(--accent2-color)] font-[family-name:var(--font-family-heading)] font-bold text-xl">Desde 12€</span>
+            <a href="/menu" class="text-[var(--primary-color)] font-[family-name:var(--font-family-body)] font-semibold hover:text-[var(--accent-color)] transition-colors duration-300">
+              Ver más <i class="fas fa-arrow-right ml-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Platos Caseros -->
+      <div class="group bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2">
+        <div class="relative h-64 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/0a2155c3-f3bb-4d3a-3147-eeabdee93800/public" alt="cocktail glass on table full of delicious food in plates in restaurant" data-media="{"id":"2197265525","src":"iStock","type":"image"}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-[#1F2937] to-transparent opacity-60"></div>
+        </div>
+        <div class="p-6">
+          <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-2xl text-[var(--dark-text-color)] mb-3">
+            Platos Tradicionales
+          </h3>
+          <p class="text-[var(--gray-text-color)] font-[family-name:var(--font-family-body)] mb-4">
+            Croquetas caseras, pimientos rellenos de bacalao, cachopo y más
+            delicias preparadas como en casa
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-[var(--accent2-color)] font-[family-name:var(--font-family-heading)] font-bold text-xl">Desde 9€</span>
+            <a href="/menu" class="text-[var(--primary-color)] font-[family-name:var(--font-family-body)] font-semibold hover:text-[var(--accent-color)] transition-colors duration-300">
+              Ver más <i class="fas fa-arrow-right ml-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="code-section py-20 bg-gradient-to-br from-[var(--dark-background-color)] to-[#2d3748] relative overflow-hidden" id="sgtz2cp">
+  <!-- Decorative Elements -->
+  <div class="absolute top-0 right-0 w-96 h-96 bg-[var(--accent-color)] rounded-full opacity-5 blur-3xl"></div>
+  <div class="absolute bottom-0 left-0 w-96 h-96 bg-[var(--accent2-color)] rounded-full opacity-5 blur-3xl"></div>
+
+  <div class="container mx-auto px-4 relative z-10">
+    <!-- Section Header -->
+    <div class="text-center mb-16">
+      <div class="inline-block bg-[var(--accent-color)] bg-opacity-20 backdrop-blur-sm border border-[var(--accent-color)] rounded-full px-6 py-3 mb-6">
+        <span class="text-[var(--accent-color)] font-[family-name:var(--font-family-heading)] font-semibold text-sm uppercase tracking-wide">
+          <i class="fas fa-utensils mr-2"></i>Nuestro Menú
+        </span>
+      </div>
+      <h2 class="font-[family-name:var(--font-family-heading)] font-bold text-4xl sm:text-5xl text-[var(--light-text-color)] mb-6">
+        Descubre Nuestra Carta Completa
+      </h2>
+      <p class="text-[var(--light-text-color)] opacity-80 text-lg font-[family-name:var(--font-family-body)] max-w-3xl mx-auto">
+        Más de 100 platos preparados con ingredientes frescos y recetas
+        tradicionales
+      </p>
+    </div>
+
+    <!-- Menu Categories Tabs -->
+    <div class="flex flex-wrap justify-center gap-4 mb-12">
+      <span class="bg-[var(--accent-color)] text-[var(--dark-text-color)] px-6 py-3 rounded-full font-[family-name:var(--font-family-heading)] font-semibold cursor-pointer">
+        <i class="fas fa-star mr-2"></i>Destacados
+      </span>
+      <span class="bg-transparent border-2 border-[var(--light-text-color)] border-opacity-30 text-[var(--light-text-color)] px-6 py-3 rounded-full font-[family-name:var(--font-family-heading)] font-semibold cursor-pointer hover:border-[var(--accent-color)] hover:text-[var(--accent-color)] transition-all duration-300">
+        Entrantes
+      </span>
+      <span class="bg-transparent border-2 border-[var(--light-text-color)] border-opacity-30 text-[var(--light-text-color)] px-6 py-3 rounded-full font-[family-name:var(--font-family-heading)] font-semibold cursor-pointer hover:border-[var(--accent-color)] hover:text-[var(--accent-color)] transition-all duration-300">
+        Carnes
+      </span>
+      <span class="bg-transparent border-2 border-[var(--light-text-color)] border-opacity-30 text-[var(--light-text-color)] px-6 py-3 rounded-full font-[family-name:var(--font-family-heading)] font-semibold cursor-pointer hover:border-[var(--accent-color)] hover:text-[var(--accent-color)] transition-all duration-300">
+        Pescados
+      </span>
+      <span class="bg-transparent border-2 border-[var(--light-text-color)] border-opacity-30 text-[var(--light-text-color)] px-6 py-3 rounded-full font-[family-name:var(--font-family-heading)] font-semibold cursor-pointer hover:border-[var(--accent-color)] hover:text-[var(--accent-color)] transition-all duration-300">
+        Postres
+      </span>
+    </div>
+
+    <!-- Menu Items Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-7xl mx-auto">
+      <!-- Plato 1: Chuletón de ternera gallega -->
+      <div class="bg-white bg-opacity-5 backdrop-blur-sm rounded-2xl overflow-hidden border border-[var(--light-text-color)] border-opacity-10 hover:border-[var(--accent-color)] hover:border-opacity-50 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/b265b69f-d86d-4849-cb0b-b06799213400/publicContain" alt="Barbecue grilled and sliced wagyu Rib Eye beef meat steak on a plate. Dark background. Top view." data-media="{"id":"1456242985","src":"iStock","type":"image"}" class="w-full h-full object-cover">
+          <div class="absolute top-3 right-3 bg-[var(--accent-color)] text-[var(--dark-text-color)] px-3 py-1 rounded-full font-[family-name:var(--font-family-heading)] font-bold text-sm">
+            <i class="fas fa-fire mr-1"></i>Premium
+          </div>
+        </div>
+        <div class="p-5">
+          <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--light-text-color)] mb-2">
+            Chuletón de Ternera Gallega
+          </h3>
+          <p class="text-[var(--light-text-color)] opacity-70 font-[family-name:var(--font-family-body)] text-sm mb-3">
+            A la piedra o brasas. Corte premium de ternera gallega
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-[var(--accent-color)] font-[family-name:var(--font-family-heading)] font-bold text-2xl">53€</span>
+            <span class="text-[var(--light-text-color)] opacity-60 text-xs">por kilo</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plato 2: Tomahawk -->
+      <div class="bg-white bg-opacity-5 backdrop-blur-sm rounded-2xl overflow-hidden border border-[var(--light-text-color)] border-opacity-10 hover:border-[var(--accent-color)] hover:border-opacity-50 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/68b0850a-cdfa-4a0f-2d1f-3626c9a9f900/publicContain" alt="Beef steak. Ribeye steak raw meat on black. Top view with copy space." data-media="{"id":"1965182362","src":"iStock","type":"image"}" class="w-full h-full object-cover">
+          <div class="absolute top-3 right-3 bg-[var(--accent3-color)] text-[var(--light-text-color)] px-3 py-1 rounded-full font-[family-name:var(--font-family-heading)] font-bold text-sm">
+            <i class="fas fa-award mr-1"></i>Especial
+          </div>
+        </div>
+        <div class="p-5">
+          <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--light-text-color)] mb-2">
+            Tomahawk
+          </h3>
+          <p class="text-[var(--light-text-color)] opacity-70 font-[family-name:var(--font-family-body)] text-sm mb-3">
+            Exquisito corte de vaca irlandesa con impresionante presentación
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-[var(--accent-color)] font-[family-name:var(--font-family-heading)] font-bold text-2xl">55€</span>
+            <span class="text-[var(--light-text-color)] opacity-60 text-xs">por kilo</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plato 3: Chuletón vaca Simmental -->
+      <div class="bg-white bg-opacity-5 backdrop-blur-sm rounded-2xl overflow-hidden border border-[var(--light-text-color)] border-opacity-10 hover:border-[var(--accent-color)] hover:border-opacity-50 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/52cd2afa-ab89-4182-5397-925e4c497400/publicContain" alt="Grilled steak with vegetables on a black plate, showcasing a gourmet meal with vibrant colors and textures." data-media="{"id":"2184328696","src":"iStock","type":"image"}" class="w-full h-full object-cover">
+          <div class="absolute top-3 right-3 bg-[var(--accent-color)] text-[var(--dark-text-color)] px-3 py-1 rounded-full font-[family-name:var(--font-family-heading)] font-bold text-sm">
+            40 días maduración
+          </div>
+        </div>
+        <div class="p-5">
+          <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--light-text-color)] mb-2">
+            Chuletón Vaca Simmental
+          </h3>
+          <p class="text-[var(--light-text-color)] opacity-70 font-[family-name:var(--font-family-body)] text-sm mb-3">
+            Lomo alto de vaca simmental con 40 días de maduración
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-[var(--accent-color)] font-[family-name:var(--font-family-heading)] font-bold text-2xl">55€</span>
+            <span class="text-[var(--light-text-color)] opacity-60 text-xs">por kilo</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plato 4: Cachopo -->
+      <div class="bg-white bg-opacity-5 backdrop-blur-sm rounded-2xl overflow-hidden border border-[var(--light-text-color)] border-opacity-10 hover:border-[var(--accent-color)] hover:border-opacity-50 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/60092462-e88f-4d2a-cc35-c20290385f00/public" alt="The combination of the juiciness of the meat, the intense flavour of the ham and the creaminess of the cheese, wrapped in a crispy coating, make it a unique gastronomic experience" data-media="{"id":"2238861686","src":"iStock","type":"image"}" class="w-full h-full object-cover">
+        </div>
+        <div class="p-5">
+          <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--light-text-color)] mb-2">
+            Cachopo
+          </h3>
+          <p class="text-[var(--light-text-color)] opacity-70 font-[family-name:var(--font-family-body)] text-sm mb-3">
+            Fantástico cachopo de ternera, jamón ibérico y queso
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-[var(--accent-color)] font-[family-name:var(--font-family-heading)] font-bold text-2xl">23€</span>
+            <span class="text-[var(--light-text-color)] opacity-60 text-xs">unidad</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plato 5: Largatitos Ibéricos -->
+      <div class="bg-white bg-opacity-5 backdrop-blur-sm rounded-2xl overflow-hidden border border-[var(--light-text-color)] border-opacity-10 hover:border-[var(--accent-color)] hover:border-opacity-50 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/b6372a0d-fe63-4659-0e0e-9ccd73bab000/publicContain" alt="Chef cutting dry-cured spanish ham Jamon." data-media="{"id":"2161374151","src":"iStock","type":"image"}" class="w-full h-full object-cover">
+        </div>
+        <div class="p-5">
+          <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--light-text-color)] mb-2">
+            Largatitos Ibéricos
+          </h3>
+          <p class="text-[var(--light-text-color)] opacity-70 font-[family-name:var(--font-family-body)] text-sm mb-3">
+            Corte muy jugoso del cerdo ibérico
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-[var(--accent-color)] font-[family-name:var(--font-family-heading)] font-bold text-2xl">15€</span>
+            <span class="text-[var(--light-text-color)] opacity-60 text-xs">ración</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plato 6: Pata de pulpo a las brasas -->
+      <div class="bg-white bg-opacity-5 backdrop-blur-sm rounded-2xl overflow-hidden border border-[var(--light-text-color)] border-opacity-10 hover:border-[var(--accent-color)] hover:border-opacity-50 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/3baf1b70-4640-4ada-253d-8a883fa84d00/publicContain" alt="Octopus food seafood octopus tentacles fresh tasty food dish pescetarianism delicious gourmet food background on the table rustic food top view copy space keto and paleo diet" data-media="{"id":"2185271766","src":"iStock","type":"image"}" class="w-full h-full object-cover">
+        </div>
+        <div class="p-5">
+          <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--light-text-color)] mb-2">
+            Pata de Pulpo a las Brasas
+          </h3>
+          <p class="text-[var(--light-text-color)] opacity-70 font-[family-name:var(--font-family-body)] text-sm mb-3">
+            Pulpo gallego preparado a las brasas con aceite de oliva
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-[var(--accent-color)] font-[family-name:var(--font-family-heading)] font-bold text-2xl">16€</span>
+            <span class="text-[var(--light-text-color)] opacity-60 text-xs">ración</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plato 7: Salteado de cordero lechal -->
+      <div class="bg-white bg-opacity-5 backdrop-blur-sm rounded-2xl overflow-hidden border border-[var(--light-text-color)] border-opacity-10 hover:border-[var(--accent-color)] hover:border-opacity-50 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/e6ec2f38-3452-4d0d-8622-73dd410cd200/publicContain" alt="Delicioso cuarto de lechazo asado en horno de leña y cazuela de barro" data-media="{"id":"2192609942","src":"iStock","type":"image"}" class="w-full h-full object-cover">
+        </div>
+        <div class="p-5">
+          <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--light-text-color)] mb-2">
+            Salteado de Cordero Lechal
+          </h3>
+          <p class="text-[var(--light-text-color)] opacity-70 font-[family-name:var(--font-family-body)] text-sm mb-3">
+            Auténtico cordero lechal deshuesado con verduritas naturales
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-[var(--accent-color)] font-[family-name:var(--font-family-heading)] font-bold text-2xl">16.50€</span>
+            <span class="text-[var(--light-text-color)] opacity-60 text-xs">ración</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plato 8: Codillo de cerdo -->
+      <div class="bg-white bg-opacity-5 backdrop-blur-sm rounded-2xl overflow-hidden border border-[var(--light-text-color)] border-opacity-10 hover:border-[var(--accent-color)] hover:border-opacity-50 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/20594578-f640-4670-80ff-5dbef63ede00/publicContain" alt="Large roasted pork knuckle with crispy golden skin served on a round wooden board with sauerkraut, placed among glasses and side dishes in a rustic restaurant atmosphere." data-media="{"id":"2232343706","src":"iStock","type":"image"}" class="w-full h-full object-cover">
+        </div>
+        <div class="p-5">
+          <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--light-text-color)] mb-2">
+            Codillo de Cerdo
+          </h3>
+          <p class="text-[var(--light-text-color)] opacity-70 font-[family-name:var(--font-family-body)] text-sm mb-3">
+            Corte del cerdo asado en su jugo a fuego lento
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-[var(--accent-color)] font-[family-name:var(--font-family-heading)] font-bold text-2xl">15€</span>
+            <span class="text-[var(--light-text-color)] opacity-60 text-xs">unidad</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plato 9: Huevos rotos con carrillera -->
+      <div class="bg-white bg-opacity-5 backdrop-blur-sm rounded-2xl overflow-hidden border border-[var(--light-text-color)] border-opacity-10 hover:border-[var(--accent-color)] hover:border-opacity-50 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/5088cb08-25b7-4f37-16e3-36ebccfd7500/publicContain" alt="Delicious plate of patatas bravas topped with jamon, fried eggs, and peppers, served at a Spanish restaurant, showcasing traditional culinary artistry and vibrant colors." data-media="{"id":"2237387626","src":"iStock","type":"image"}" class="w-full h-full object-cover">
+        </div>
+        <div class="p-5">
+          <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--light-text-color)] mb-2">
+            Huevos Rotos con Carrillera
+          </h3>
+          <p class="text-[var(--light-text-color)] opacity-70 font-[family-name:var(--font-family-body)] text-sm mb-3">
+            Huevos rotos con carrillera de ternera y patatas
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-[var(--accent-color)] font-[family-name:var(--font-family-heading)] font-bold text-2xl">15€</span>
+            <span class="text-[var(--light-text-color)] opacity-60 text-xs">ración</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plato 10: Pimientos rellenos de bacalao -->
+      <div class="bg-white bg-opacity-5 backdrop-blur-sm rounded-2xl overflow-hidden border border-[var(--light-text-color)] border-opacity-10 hover:border-[var(--accent-color)] hover:border-opacity-50 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/d5975248-d817-4d94-7a69-bafabd348e00/publicContain" alt="Festive gathering snack served on lettuce. Simple and tasty food." data-media="{"id":"2192257035","src":"iStock","type":"image"}" class="w-full h-full object-cover">
+        </div>
+        <div class="p-5">
+          <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--light-text-color)] mb-2">
+            Pimientos del Piquillo Rellenos
+          </h3>
+          <p class="text-[var(--light-text-color)] opacity-70 font-[family-name:var(--font-family-body)] text-sm mb-3">
+            Rellenos de bacalao, totalmente caseros (4 unidades)
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-[var(--accent-color)] font-[family-name:var(--font-family-heading)] font-bold text-2xl">12€</span>
+            <span class="text-[var(--light-text-color)] opacity-60 text-xs">unidad</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plato 11: Surtido de croquetas -->
+      <div class="bg-white bg-opacity-5 backdrop-blur-sm rounded-2xl overflow-hidden border border-[var(--light-text-color)] border-opacity-10 hover:border-[var(--accent-color)] hover:border-opacity-50 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/521a01c1-c96c-4952-a05a-738d4d8d4300/publicContain" alt="Close-up of Spanish Jamon Croquettes with White Sauce" data-media="{"id":"2152169503","src":"iStock","type":"image"}" class="w-full h-full object-cover">
+        </div>
+        <div class="p-5">
+          <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--light-text-color)] mb-2">
+            Surtido de Croquetas
+          </h3>
+          <p class="text-[var(--light-text-color)] opacity-70 font-[family-name:var(--font-family-body)] text-sm mb-3">
+            Jamón ibérico, cocido y rabo de toro
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-[var(--accent-color)] font-[family-name:var(--font-family-heading)] font-bold text-2xl">10€</span>
+            <span class="text-[var(--light-text-color)] opacity-60 text-xs">ración</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Plato 12: Tartar de salchichón -->
+      <div class="bg-white bg-opacity-5 backdrop-blur-sm rounded-2xl overflow-hidden border border-[var(--light-text-color)] border-opacity-10 hover:border-[var(--accent-color)] hover:border-opacity-50 transition-all duration-300 transform hover:-translate-y-1 hover:shadow-2xl">
+        <div class="relative h-48 overflow-hidden">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/0a8a3844-817f-44d4-85b0-97f325459400/publicContain" alt="Beef Tartare Hovezi Tatarak Czech Style with Raw Egg Yolk, Topinki Toasted Bread Red Onion and Gherkin" data-media="{"id":"2236388122","src":"iStock","type":"image"}" class="w-full h-full object-cover">
+        </div>
+        <div class="p-5">
+          <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--light-text-color)] mb-2">
+            Tartar de Salchichón de Málaga
+          </h3>
+          <p class="text-[var(--light-text-color)] opacity-70 font-[family-name:var(--font-family-body)] text-sm mb-3">
+            Especialidad de salchichón de Málaga en tartar
+          </p>
+          <div class="flex items-center justify-between">
+            <span class="text-[var(--accent-color)] font-[family-name:var(--font-family-heading)] font-bold text-2xl">12€</span>
+            <span class="text-[var(--light-text-color)] opacity-60 text-xs">ración</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA Button -->
+    <div class="text-center mt-12">
+      <a href="/menu" class="inline-flex items-center bg-[var(--accent-color)] text-[var(--dark-text-color)] px-10 py-5 rounded-[var(--button-rounded-radius)] font-[family-name:var(--font-family-heading)] font-bold text-lg hover:bg-[var(--accent2-color)] transition-all duration-300 transform hover:scale-105 shadow-2xl">
+        Ver Menú Completo
+        <i class="fas fa-arrow-right ml-3"></i>
+      </a>
+      <p class="text-[var(--light-text-color)] opacity-60 font-[family-name:var(--font-family-body)] text-sm mt-4">
+        <i class="fas fa-info-circle mr-2"></i>Consulta nuestra carta completa
+        con todos los platos y alérgenos
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="code-section py-20 bg-white relative" id="snnkxe">
+  <div class="container mx-auto px-4">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <!-- Image Side -->
+      <div class="relative">
+        <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/c34b3f65-2b8b-4a7f-6a7d-78997faa4d00/publicContain" alt="Dinner banquet table with salmon and branded fruits in restaurant and red cocktail glass in focus Spritz" data-media="{"id":"1962797150","src":"iStock","type":"image"}" class="w-full h-full object-cover">
+        </div>
+        <!-- Floating Card -->
+        <div class="absolute -bottom-6 -right-6 bg-[var(--accent-color)] rounded-2xl p-6 shadow-2xl transform hover:scale-105 transition-all duration-300 max-w-xs">
+          <div class="flex items-start space-x-4">
+            <div class="bg-white bg-opacity-20 rounded-full p-3">
+              <i class="fas fa-utensils text-[var(--dark-text-color)] text-2xl"></i>
+            </div>
+            <div>
+              <p class="font-[family-name:var(--font-family-heading)] font-bold text-2xl text-[var(--dark-text-color)]">
+                100+
+              </p>
+              <p class="text-[var(--dark-text-color)] font-[family-name:var(--font-family-body)] text-sm">
+                Platos en menú
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Content Side -->
+      <div>
+        <div class="inline-block bg-[var(--accent-color)] bg-opacity-10 px-4 py-2 rounded-full mb-4">
+          <span class="text-[var(--accent2-color)] font-[family-name:var(--font-family-heading)] font-semibold text-sm uppercase tracking-wide">Por qué elegirnos</span>
+        </div>
+
+        <h2 class="font-[family-name:var(--font-family-heading)] font-bold text-4xl sm:text-5xl text-[var(--dark-text-color)] mb-6 leading-tight">
+          Experiencia Gastronómica Auténtica
+        </h2>
+
+        <p class="text-[var(--gray-text-color)] text-lg font-[family-name:var(--font-family-body)] mb-8 leading-relaxed">
+          En Mesón La Piedra, combinamos la tradición culinaria española
+          con ingredientes de la más alta calidad. Cada plato es una celebración
+          de los sabores auténticos.
+        </p>
+
+        <!-- Features List -->
+        <div class="space-y-6 mb-8">
+          <div class="flex items-start space-x-4 group">
+            <div class="flex-shrink-0 w-12 h-12 bg-[var(--accent-color)] bg-opacity-10 rounded-xl flex items-center justify-center group-hover:bg-[var(--accent-color)] transition-all duration-300">
+              <i class="fas fa-fire text-[var(--accent2-color)] text-xl group-hover:text-[var(--dark-text-color)] transition-colors duration-300"></i>
+            </div>
+            <div>
+              <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--dark-text-color)] mb-2">
+                Carnes Premium a la Piedra
+              </h3>
+              <p class="text-[var(--gray-text-color)] font-[family-name:var(--font-family-body)]">
+                Cocina tu carne al punto perfecto en piedra volcánica. Ternera
+                gallega, vaca Simmental y más
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start space-x-4 group">
+            <div class="flex-shrink-0 w-12 h-12 bg-[var(--accent-color)] bg-opacity-10 rounded-xl flex items-center justify-center group-hover:bg-[var(--accent-color)] transition-all duration-300">
+              <i class="fas fa-award text-[var(--accent2-color)] text-xl group-hover:text-[var(--dark-text-color)] transition-colors duration-300"></i>
+            </div>
+            <div>
+              <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--dark-text-color)] mb-2">
+                Productos Ibéricos de Calidad
+              </h3>
+              <p class="text-[var(--gray-text-color)] font-[family-name:var(--font-family-body)]">
+                Selección de los mejores cortes ibéricos: secreto, pluma,
+                largatitos y jamón
+              </p>
+            </div>
+          </div>
+
+          <div class="flex items-start space-x-4 group">
+            <div class="flex-shrink-0 w-12 h-12 bg-[var(--accent-color)] bg-opacity-10 rounded-xl flex items-center justify-center group-hover:bg-[var(--accent-color)] transition-all duration-300">
+              <i class="fas fa-heart text-[var(--accent2-color)] text-xl group-hover:text-[var(--dark-text-color)] transition-colors duration-300"></i>
+            </div>
+            <div>
+              <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--dark-text-color)] mb-2">
+                Recetas Caseras Tradicionales
+              </h3>
+              <p class="text-[var(--gray-text-color)] font-[family-name:var(--font-family-body)]">
+                Croquetas, pimientos rellenos y más platos preparados con amor y
+                tradición
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <a href="/about" class="inline-flex items-center bg-[var(--primary-color)] text-[var(--primary-button-text-color)] px-8 py-4 rounded-[var(--button-rounded-radius)] font-[family-name:var(--font-family-heading)] font-bold hover:bg-[var(--primary-button-hover-bg-color)] transition-all duration-300 transform hover:scale-105 shadow-lg">
+          Conoce Más Sobre Nosotros
+          <i class="fas fa-arrow-right ml-2"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="code-section py-20 bg-[var(--dark-background-color)] relative overflow-hidden" id="swy96r">
+  <!-- Decorative Elements -->
+  <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-[var(--accent-color)] via-[var(--accent2-color)] to-[var(--accent3-color)]"></div>
+  <div class="absolute top-20 right-10 w-64 h-64 bg-[var(--accent-color)] rounded-full opacity-5 blur-3xl"></div>
+  <div class="absolute bottom-20 left-10 w-64 h-64 bg-[var(--accent2-color)] rounded-full opacity-5 blur-3xl"></div>
+
+  <div class="container mx-auto px-4 relative z-10">
+    <!-- Section Header -->
+    <div class="text-center mb-16">
+      <h2 class="font-[family-name:var(--font-family-heading)] font-bold text-4xl sm:text-5xl text-[var(--light-text-color)] mb-4">
+        Tu Mesa Te Espera
+      </h2>
+      <p class="text-[var(--light-text-color)] opacity-80 text-lg font-[family-name:var(--font-family-body)] max-w-2xl mx-auto">
+        Reserva ahora y disfruta de una experiencia gastronómica inolvidable
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
+      <!-- Left: Image Gallery -->
+      <div class="grid grid-cols-2 gap-4">
+        <div class="space-y-4">
+          <div class="rounded-2xl overflow-hidden shadow-2xl transform hover:scale-105 transition-all duration-300">
+            <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/bb429b3c-debf-481c-8e15-ff8f6ced2f00/publicContain" alt="An outdoor table set with colorful Italian pasta dishes and a bottle of sparkling water, creating a fresh and inviting Mediterranean dining atmosphere." data-media="{"id":"2214224050","src":"iStock","type":"image"}" class="w-full h-64 object-cover">
+          </div>
+          <div class="rounded-2xl overflow-hidden shadow-2xl transform hover:scale-105 transition-all duration-300">
+            <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/e9500128-8062-42bf-959c-b08d9af52b00/publicContain" alt="Hand holding menu with various lunch and dinner options, beautifully arranged. Vase with green branch on table adding touch of nature" data-media="{"id":"2168613687","src":"iStock","type":"image"}" class="w-full h-48 object-cover">
+          </div>
+        </div>
+        <div class="space-y-4 pt-8">
+          <div class="rounded-2xl overflow-hidden shadow-2xl transform hover:scale-105 transition-all duration-300">
+            <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/01bb29ad-9539-4845-f4fd-2fc3adb2df00/public" alt="Friends enjoy a dinner party with pizza and rose wine in a bar or a restaurant." data-media="{"id":"2201499922","src":"iStock","type":"image"}" class="w-full h-48 object-cover">
+          </div>
+          <div class="rounded-2xl overflow-hidden shadow-2xl transform hover:scale-105 transition-all duration-300">
+            <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/154acda2-5072-4c82-c042-44bf5609bc00/public" alt="image of restaurant menu . concept" data-media="{"id":"1012569708","src":"iStock","type":"image"}" class="w-full h-64 object-cover">
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: CTA Content -->
+      <div class="bg-gradient-to-br from-[#2a3a4a] to-[#1F2937] rounded-3xl p-8 sm:p-12 shadow-2xl border border-[var(--dark-border-color)] transform hover:scale-105 transition-all duration-500">
+        <div class="mb-8">
+          <div class="inline-flex items-center bg-[var(--accent-color)] bg-opacity-20 backdrop-blur-sm border border-[var(--accent-color)] rounded-full px-4 py-2 mb-6">
+            <i class="fas fa-calendar-check text-[var(--accent-color)] mr-2"></i>
+            <span class="text-[var(--light-text-color)] font-[family-name:var(--font-family-body)] text-sm font-semibold">Reserva Online</span>
+          </div>
+
+          <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-3xl sm:text-4xl text-[var(--light-text-color)] mb-4">
+            Asegura Tu Experiencia
+          </h3>
+          <p class="text-[var(--light-text-color)] opacity-80 font-[family-name:var(--font-family-body)] text-lg mb-6">
+            No te quedes sin sitio. Reserva tu mesa ahora y disfruta de nuestras
+            especialidades en un ambiente acogedor.
+          </p>
+        </div>
+
+        <!-- Benefits List -->
+        <div class="space-y-4 mb-8">
+          <div class="flex items-center space-x-3">
+            <div class="flex-shrink-0 w-8 h-8 bg-[var(--accent-color)] rounded-full flex items-center justify-center">
+              <i class="fas fa-check text-[var(--dark-text-color)] text-sm"></i>
+            </div>
+            <span class="text-[var(--light-text-color)] font-[family-name:var(--font-family-body)]">Confirmación inmediata</span>
+          </div>
+          <div class="flex items-center space-x-3">
+            <div class="flex-shrink-0 w-8 h-8 bg-[var(--accent-color)] rounded-full flex items-center justify-center">
+              <i class="fas fa-check text-[var(--dark-text-color)] text-sm"></i>
+            </div>
+            <span class="text-[var(--light-text-color)] font-[family-name:var(--font-family-body)]">Mesa garantizada</span>
+          </div>
+          <div class="flex items-center space-x-3">
+            <div class="flex-shrink-0 w-8 h-8 bg-[var(--accent-color)] rounded-full flex items-center justify-center">
+              <i class="fas fa-check text-[var(--dark-text-color)] text-sm"></i>
+            </div>
+            <span class="text-[var(--light-text-color)] font-[family-name:var(--font-family-body)]">Atención personalizada</span>
+          </div>
+        </div>
+
+        <a href="/reservations" class="block w-full text-center bg-[var(--accent-color)] text-[var(--dark-text-color)] px-8 py-4 rounded-[var(--button-rounded-radius)] font-[family-name:var(--font-family-heading)] font-bold text-lg hover:bg-[var(--accent2-color)] transition-all duration-300 transform hover:scale-105 shadow-lg">
+          Reservar Ahora
+          <i class="fas fa-arrow-right ml-2"></i>
+        </a>
+
+        <p class="text-[var(--light-text-color)] text-sm font-[family-name:var(--font-family-body)] opacity-60 text-center mt-4">
+          <i class="fas fa-phone mr-2"></i>
+          ¿Prefieres llamar? Visita nuestra página de contacto
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+</div><div><footer id="global-footer" class="code-section bg-[var(--dark-background-color)] text-[var(--light-text-color)] pt-16 pb-8">
+  <div class="container mx-auto px-4">
+    <!-- Main Footer Content -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+      <!-- Brand Column -->
+      <div class="col-span-1 sm:col-span-2 lg:col-span-1">
+        <a href="/" class="inline-block mb-6">
+          <img src="https://imagedelivery.net/xaKlCos5cTg_1RWzIu_h-A/d5bb251d-6385-4c07-287d-2aa43eee3f00/public" alt="Mesón La Piedra" class="h-28 py-2 w-auto" data-logo="">
+        </a>
+        <p class="text-[var(--light-text-color)] opacity-80 font-[family-name:var(--font-family-body)] mb-6 leading-relaxed">
+          Auténtica cocina tradicional española con las mejores carnes a la
+          piedra y especialidades ibéricas.
+        </p>
+        <!-- Social Media -->
+        <div class="flex space-x-4">
+          <a href="#" class="w-10 h-10 bg-[var(--accent-color)] bg-opacity-20 hover:bg-[var(--accent-color)] rounded-full flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+            <i class="fab fa-facebook-f text-[var(--light-text-color)]"></i>
+          </a>
+          <a href="#" class="w-10 h-10 bg-[var(--accent-color)] bg-opacity-20 hover:bg-[var(--accent-color)] rounded-full flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+            <i class="fab fa-instagram text-[var(--light-text-color)]"></i>
+          </a>
+          <a href="#" class="w-10 h-10 bg-[var(--accent-color)] bg-opacity-20 hover:bg-[var(--accent-color)] rounded-full flex items-center justify-center transition-all duration-300 transform hover:scale-110">
+            <i class="fab fa-tripadvisor text-[var(--light-text-color)]"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--light-text-color)] mb-6">
+          Enlaces Rápidos
+        </h3>
+        <ul class="space-y-3">
+          <li>
+            <a href="/" class="text-[var(--light-text-color)] opacity-80 hover:opacity-100 hover:text-[var(--accent-color)] transition-all duration-300 font-[family-name:var(--font-family-body)] flex items-center">
+              <i class="fas fa-chevron-right text-[var(--accent-color)] mr-2 text-sm"></i>
+              Home
+            </a>
+          </li>
+          <li>
+            <a href="/about" class="text-[var(--light-text-color)] opacity-80 hover:opacity-100 hover:text-[var(--accent-color)] transition-all duration-300 font-[family-name:var(--font-family-body)] flex items-center">
+              <i class="fas fa-chevron-right text-[var(--accent-color)] mr-2 text-sm"></i>
+              Nosotros
+            </a>
+          </li>
+          <li>
+            <a href="/menu" class="text-[var(--light-text-color)] opacity-80 hover:opacity-100 hover:text-[var(--accent-color)] transition-all duration-300 font-[family-name:var(--font-family-body)] flex items-center">
+              <i class="fas fa-chevron-right text-[var(--accent-color)] mr-2 text-sm"></i>
+              Menú
+            </a>
+          </li>
+          <li>
+            <a href="/reservations" class="text-[var(--light-text-color)] opacity-80 hover:opacity-100 hover:text-[var(--accent-color)] transition-all duration-300 font-[family-name:var(--font-family-body)] flex items-center">
+              <i class="fas fa-chevron-right text-[var(--accent-color)] mr-2 text-sm"></i>
+              Reservas
+            </a>
+          </li>
+          <li>
+            <a href="/gallery" class="text-[var(--light-text-color)] opacity-80 hover:opacity-100 hover:text-[var(--accent-color)] transition-all duration-300 font-[family-name:var(--font-family-body)] flex items-center">
+              <i class="fas fa-chevron-right text-[var(--accent-color)] mr-2 text-sm"></i>
+              Galería
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- More Links -->
+      <div>
+        <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--light-text-color)] mb-6">
+          Más Información
+        </h3>
+        <ul class="space-y-3">
+          <li>
+            <a href="/contact" class="text-[var(--light-text-color)] opacity-80 hover:opacity-100 hover:text-[var(--accent-color)] transition-all duration-300 font-[family-name:var(--font-family-body)] flex items-center">
+              <i class="fas fa-chevron-right text-[var(--accent-color)] mr-2 text-sm"></i>
+              Contacto
+            </a>
+          </li>
+          <li>
+            <a href="/events" class="text-[var(--light-text-color)] opacity-80 hover:opacity-100 hover:text-[var(--accent-color)] transition-all duration-300 font-[family-name:var(--font-family-body)] flex items-center">
+              <i class="fas fa-chevron-right text-[var(--accent-color)] mr-2 text-sm"></i>
+              Eventos
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h3 class="font-[family-name:var(--font-family-heading)] font-bold text-xl text-[var(--light-text-color)] mb-6">
+          Contacto
+        </h3>
+        <ul class="space-y-4">
+          <li class="flex items-start space-x-3">
+            <i class="fas fa-map-marker-alt text-[var(--accent-color)] mt-1"></i>
+            <div class="text-[var(--light-text-color)] opacity-80 font-[family-name:var(--font-family-body)]">
+              <strong>Mesón La Piedra (Teatinos)</strong><br>
+              C/Andrómeda, 7<br><br>
+              <strong>Rincón de la Piedra</strong><br>
+              Av Carlos Haya, 1
+            </div>
+          </li>
+          <li class="flex items-start space-x-3">
+            <i class="fas fa-phone text-[var(--accent-color)] mt-1"></i>
+            <div class="text-[var(--light-text-color)] opacity-80 font-[family-name:var(--font-family-body)]">
+              <a href="tel:+34951023309" class="hover:text-[var(--accent-color)] transition-colors">951 02 33 09</a>
+              |
+              <a href="tel:+34952396328" class="hover:text-[var(--accent-color)] transition-colors">952 39 63 28</a><br>
+              <a href="tel:+34640219339" class="hover:text-[var(--accent-color)] transition-colors">640 21 93 39</a>
+            </div>
+          </li>
+          <li class="flex items-start space-x-3">
+            <i class="fab fa-whatsapp text-[var(--accent-color)] mt-1"></i>
+            <span class="text-[var(--light-text-color)] opacity-80 font-[family-name:var(--font-family-body)]">
+              <a href="https://wa.me/34622151290" target="_blank" class="hover:text-[var(--accent-color)] transition-colors">622 15 12 90</a>
+            </span>
+          </li>
+          <li class="flex items-start space-x-3">
+            <i class="fas fa-envelope text-[var(--accent-color)] mt-1"></i>
+            <span class="text-[var(--light-text-color)] opacity-80 font-[family-name:var(--font-family-body)]">
+              <a href="mailto:info@grupolapiedra.es" class="hover:text-[var(--accent-color)] transition-colors">info@grupolapiedra.es</a>
+            </span>
+          </li>
+          <li class="flex items-start space-x-3">
+            <i class="fas fa-clock text-[var(--accent-color)] mt-1"></i>
+            <div class="text-[var(--light-text-color)] opacity-80 font-[family-name:var(--font-family-body)]">
+              <strong>Lun-Jue:</strong> 13:00-16:00 | 20:00-23:30<br>
+              <strong>Vie-Dom:</strong> 13:00-16:00 | 20:00-0:00
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t border-[var(--dark-border-color)] pt-8">
+      <div class="flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0">
+        <p class="text-[var(--light-text-color)] opacity-60 font-[family-name:var(--font-family-body)] text-sm text-center sm:text-left">
+          © 2026 Mesón La Piedra. Todos los derechos reservados.
+        </p>
+        <div class="flex space-x-6">
+          <a href="#" class="text-[var(--light-text-color)] opacity-60 hover:opacity-100 hover:text-[var(--accent-color)] transition-all duration-300 font-[family-name:var(--font-family-body)] text-sm">
+            Política de Privacidad
+          </a>
+          <a href="#" class="text-[var(--light-text-color)] opacity-60 hover:opacity-100 hover:text-[var(--accent-color)] transition-all duration-300 font-[family-name:var(--font-family-body)] text-sm">
+            Términos y Condiciones
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+</div></div><script src="/embed/main.umd.js"></script>
+      </div>
+    </div>
+  </body></html>" style="width: 100%; height: 100%; top: 0px;">
